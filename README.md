@@ -1,101 +1,136 @@
 
+<!-- ================= HEADER ================= -->
+
 <div align="center">
 
-# Hi 👋, I'm Mohammed Ahmed Abdelmaksoud
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151B35,50:44318D,100:168AAD&height=220&section=header&text=Mohammed%20Abdelmaksoud&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20%7C%20Business%20Intelligence%20%7C%20Python&descAlignY=58&descSize=15" width="100%" />
 
-### Data Analyst | Business Intelligence | Data Storytelling
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Exploring+the+World+of+Data+%26+AI+%F0%9F%A4%96;Learning%2C+Building+%26+Growing+%F0%9F%9A%80" />
 
-Turning complex data into meaningful insights and smarter business decisions.
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/m-abdelmaksoud-data/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mabdelmaksoud763@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=MohammedAbdelmaksoud10&label=PROFILE+VIEWS&color=7657D5&style=for-the-badge" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ================= SOCIALS ================= -->
 
-I'm a Data Analyst passionate about exploring data, uncovering hidden patterns, and transforming raw information into actionable business insights.
+<h2 align="center">🌐 Connect With Me</h2>
 
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 🔍 Experienced in data cleaning, transformation, and exploratory analysis.
-- 📈 Focused on building interactive dashboards and meaningful data stories.
-- 🌱 Currently learning Statistics, Machine Learning, and Advanced SQL.
-- 🤝 Open to collaborating on Data Analysis and Visualization projects.
+<div align="center">
 
----
+<a href="https://www.linkedin.com/in/m-abdelmaksoud-data/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-## 🛠️ Tech Stack
+<a href="https://github.com/MohammedAbdelmaksoud10">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-**Programming & Data Analysis**
+<a href="mailto:mabdelmaksoud763@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Business Intelligence & Visualization**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+</div>
 
 ---
 
-## 🚀 Featured Projects
+<!-- ================= ABOUT ================= -->
 
-### 1. Maji Ndogo – Water Crisis Analysis
-**SQL | MySQL Workbench**
+<h2 align="center">👨‍💻 A Little About Me</h2>
 
-- Analyzed 60K+ survey records.
-- Identified infrastructure failures and peak water collection times.
-- Used CTEs, Window Functions, and multi-table JOINs.
+<div align="center">
 
-### 2. Retail Business Intelligence
-**Excel | Power Query**
+I'm a Data Analyst passionate about exploring data, discovering patterns, and turning raw information into meaningful insights.
 
-- Analyzed 1,000+ retail transactions.
-- Identified top-performing branches and product categories.
-- Delivered actionable business insights.
+I enjoy working with data, building interactive dashboards, and continuously exploring how technology and AI can solve real-world problems.
 
-### 3. Netflix Content Strategy Analysis
-**Excel | Power Query**
+**Curiosity drives me. Data tells the story.**
 
-- Processed and cleaned 8,000+ records.
-- Explored content trends and production patterns.
-- Built an interactive analytical dashboard.
+</div>
 
 ---
 
-## 🎓 Experience & Community
+<!-- ================= TECH STACK ================= -->
 
-- Vice Head of AI – GDG On Campus AOU.
-- AI & Data Analysis Technical Mentor.
-- Data Analysis Intern – National Telecommunication Institute.
-- Former Head of IT – Mesh Hackers.
+<h2 align="center">🛠️ Technologies & Tools</h2>
+
+<h3 align="center">💻 Programming & Databases</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode" />
+
+</div>
+
+<h3 align="center">📊 Data Analysis & Visualization</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+</div>
+
+<h3 align="center">🧠 Currently Exploring</h3>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Statistics-6C63FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F61?style=flat-square"/>
+<img src="https://img.shields.io/badge/Business_Intelligence-168AAD?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data_Science-7B61A8?style=flat-square"/>
+
+</div>
 
 ---
 
-## 📚 Currently Learning
+<!-- ================= GITHUB STATS ================= -->
 
-- Statistics & Probability
-- Machine Learning
-- Advanced SQL
-- Data Science
+<h2 align="center">📈 GitHub Analytics</h2>
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=MohammedAbdelmaksoud10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedAbdelmaksoud10&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=MohammedAbdelmaksoud10&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 🤝 Let's Connect
+<!-- ================= TROPHIES ================= -->
 
-I'm always interested in connecting with people who share a passion for data, technology, and continuous learning.
+<h2 align="center">🏆 GitHub Achievements</h2>
 
-[LinkedIn](https://www.linkedin.com/in/m-abdelmaksoud-data/) | [Email](mailto:mabdelmaksoud763@gmail.com)
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=MohammedAbdelmaksoud10&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" />
+
+</div>
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+### 💡 Always Learning. Always Building.
+
+*Thanks for visiting my profile!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:168AAD,50:44318D,100:151B35&height=110&section=footer" width="100%"/>
 
 </div>
