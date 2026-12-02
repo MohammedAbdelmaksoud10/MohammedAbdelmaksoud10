@@ -1,41 +1,101 @@
-<h1 align="center">Hi , I'm Mohamed Abdelmaksoud</h1>
-<h3 align="center">A Data Analyst passionate about turning complex data into actionable insights and smarter business decisions.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mohammedabdelmaksoud10&label=Profile%20views&color=0e75b6&style=flat" alt="mohammedabdelmaksoud10" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mohammedabdelmaksoud10" alt="mohammedabdelmaksoud10" /></a> </p>
+# Hi 👋, I'm Mohammed Ahmed Abdelmaksoud
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+### Data Analyst | Business Intelligence | Data Storytelling
 
-- I'm currently exploring **Data Analysis & Business Intelligence**
+Turning complex data into meaningful insights and smarter business decisions.
 
-- I'm currently learning **Statistics, Machine Learning, Advanced SQL & Data Science**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/m-abdelmaksoud-data/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mabdelmaksoud763@gmail.com)
 
-- I'm looking to collaborate on **Data Analysis & Visualization Projects**
+</div>
 
-- I'm always open to learning about **Advanced Analytics & Machine Learning**
+---
 
-- 👨‍💻 All of my projects are available at [https://github.com/MohammedAbdelmaksoud10](https://github.com/MohammedAbdelmaksoud10)
+## 👨‍💻 About Me
 
-- Ask me about **Python, SQL, Power BI, Excel, Data Analysis & Data Visualization**
+I'm a Data Analyst passionate about exploring data, uncovering hidden patterns, and transforming raw information into actionable business insights.
 
-- 📫 How to reach me **mabdelmaksoud763@gmail.com**
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🔍 Experienced in data cleaning, transformation, and exploratory analysis.
+- 📈 Focused on building interactive dashboards and meaningful data stories.
+- 🌱 Currently learning Statistics, Machine Learning, and Advanced SQL.
+- 🤝 Open to collaborating on Data Analysis and Visualization projects.
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/m-abdelmaksoud-data/](https://www.linkedin.com/in/m-abdelmaksoud-data/)
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/m-abdelmaksoud-data" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="m-abdelmaksoud-data" height="30" width="40" /></a>
-<a href="https://kaggle.com/mohamed20055" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="mohamed20055" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/m_abdelmaksoud" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="m_abdelmaksoud" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/mohammedabdelmaksoud10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="mohammedabdelmaksoud10" height="30" width="40" /></a>
-</p>
+## 🛠️ Tech Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+**Programming & Data Analysis**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohammedabdelmaksoud10&show_icons=true&locale=en&layout=compact" alt="mohammedabdelmaksoud10" /></p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mohammedabdelmaksoud10&show_icons=true&locale=en" alt="mohammedabdelmaksoud10" /></p>
+**Business Intelligence & Visualization**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohammedabdelmaksoud10&" alt="mohammedabdelmaksoud10" /></p>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Maji Ndogo – Water Crisis Analysis
+**SQL | MySQL Workbench**
+
+- Analyzed 60K+ survey records.
+- Identified infrastructure failures and peak water collection times.
+- Used CTEs, Window Functions, and multi-table JOINs.
+
+### 2. Retail Business Intelligence
+**Excel | Power Query**
+
+- Analyzed 1,000+ retail transactions.
+- Identified top-performing branches and product categories.
+- Delivered actionable business insights.
+
+### 3. Netflix Content Strategy Analysis
+**Excel | Power Query**
+
+- Processed and cleaned 8,000+ records.
+- Explored content trends and production patterns.
+- Built an interactive analytical dashboard.
+
+---
+
+## 🎓 Experience & Community
+
+- Vice Head of AI – GDG On Campus AOU.
+- AI & Data Analysis Technical Mentor.
+- Data Analysis Intern – National Telecommunication Institute.
+- Former Head of IT – Mesh Hackers.
+
+---
+
+## 📚 Currently Learning
+
+- Statistics & Probability
+- Machine Learning
+- Advanced SQL
+- Data Science
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with people who share a passion for data, technology, and continuous learning.
+
+[LinkedIn](https://www.linkedin.com/in/m-abdelmaksoud-data/) | [Email](mailto:mabdelmaksoud763@gmail.com)
+
+</div>
