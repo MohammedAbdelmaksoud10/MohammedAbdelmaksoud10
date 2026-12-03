@@ -47,7 +47,11 @@
 
 <td width="45%" align="center" valign="middle">
 
-<img src="assets/data-workspace.png" width="100%" alt="Dark Pixel Art Data Analyst Workspace"/>
+<img
+  src="assets/about-me-data-analyst.gif"
+  width="100%"
+  alt="Animated Purple Data Analysis Workspace"
+/>
 
 </td>
 </tr>
