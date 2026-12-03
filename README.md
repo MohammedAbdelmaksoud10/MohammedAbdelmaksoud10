@@ -5,7 +5,7 @@
 </p>
 
 <h1 align="center">
-  Hi 👋, I'm Mohammed Abdelmaksoud
+  Hi 🤓, I'm Mohammed Abdelmaksoud
 </h1>
 
 <p align="center">
