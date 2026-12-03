@@ -1,29 +1,19 @@
-
 <!-- ANIMATED BANNER -->
 <p align="center">
   <img src="assets/data-analyst-workspace.gif" width="100%" alt="Mohammed's Data Analyst Workspace"/>
 </p>
 
-<h1 align="center">
-  Hey! I'm Mohammed — Always Exploring, Always Learning.
-</h1>
+<h1 align="center">Hey, I'm Mohammed 👋</h1>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Turning+Data+into+Insights;Python+%7C+SQL+%7C+Power+BI;Always+Learning+%26+Building"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Dashboards+%26+Data+Storytelling"
     alt="Typing SVG"
   />
 </p>
 
 <p align="center">
-  <i>
-    Exploring data, discovering patterns, and turning numbers
-    into meaningful insights.
-  </i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MohammedAbdelmaksoud10&label=Profile%20Views&color=9b59b6&style=for-the-badge" alt="Profile Views"/>
+  <i>Turning raw data into clear, decision-ready insights.</i>
 </p>
 
 <br/>
@@ -35,13 +25,13 @@
 <tr>
 <td width="55%" valign="middle">
 
-- 📊 Interested in **Data Analysis and Business Intelligence**.
-- 🐍 Working with **Python** for data analysis and manipulation.
-- 🗄️ Using **SQL** to explore and work with databases.
-- 📈 Building dashboards using **Power BI and Plotly**.
-- 🔍 Enjoy discovering patterns and extracting insights from data.
-- 🌱 Currently learning **Statistics, Advanced SQL, Linear Regression, and Machine Learning**.
-- 🎯 Always looking to learn, experiment, and build practical projects.
+- 📊 **Data Analyst** focused on analysis, dashboards, and business intelligence.
+- 🐍 Using **Python** (Pandas, Matplotlib, Seaborn, Plotly) for cleaning, analysis, and visualization.
+- 🗄️ Using **SQL** to query and explore relational databases.
+- 📈 Building interactive dashboards with **Power BI**.
+- 🧑‍💼 Served as **Team Leader** in the Digital Egypt Pioneers Initiative (DEPI), and received a Certificate of Appreciation.
+- 🎓 Studying through the **ALX Data Analytics** and **Explore AI Academy** programs, and accepted into the **TEDxAOU** Advanced Data Analysis program.
+- 📚 Currently learning **Statistics, Advanced SQL, Linear Regression, and Machine Learning**.
 
 </td>
 
@@ -63,78 +53,87 @@
 <h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
-
-<a href="https://github.com/MohammedAbdelmaksoud10">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/m-abdelmaksoud-data/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:mabdelmaksoud763@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
+  <a href="https://www.linkedin.com/in/m-abdelmaksoud-data/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/MohammedAbdelmaksoud10">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:mabdelmaksoud763@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 <br/>
 
 <!-- TECH STACK -->
-<h2 align="center">🛠️ Technologies & Tools</h2>
+<h2 align="center">🛠️ Tech Stack</h2>
 
-<h3 align="center">💻 Programming & Databases</h3>
-
+<h3 align="center">Languages & Databases</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode&theme=dark" alt="Programming and Database Tools"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 </p>
 
+<h3 align="center">Analysis & Visualization</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Advanced_SQL-4479A1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
 </p>
 
-<h3 align="center">📊 Data Analysis & Visualization</h3>
-
+<h3 align="center">Business Intelligence</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data_Mining-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
 </p>
 
-<h3 align="center">📈 Business Intelligence & Productivity</h3>
-
+<h3 align="center">Tools & Environment</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" alt="Google Colab"/>
+  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda"/>
 </p>
 
-<h3 align="center">📚 Currently Learning</h3>
-
+<h3 align="center">Currently Learning</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Statistics-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Linear_Regression-6A5ACD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
-</p>
-
-<br/>
-
-<!-- GITHUB TROPHIES -->
-<h2 align="center">🏆 GitHub Trophies</h2>
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=MohammedAbdelmaksoud10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6"
-    alt="GitHub Trophies"
-  />
+  <img src="https://img.shields.io/badge/Statistics-8A2BE2?style=for-the-badge" alt="Statistics"/>
+  <img src="https://img.shields.io/badge/Advanced_SQL-4479A1?style=for-the-badge" alt="Advanced SQL"/>
+  <img src="https://img.shields.io/badge/Linear_Regression-6A5ACD?style=for-the-badge" alt="Linear Regression"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" alt="Machine Learning"/>
 </p>
 
 <br/>
+
+<!-- FEATURED PROJECTS (uncomment and fill when ready)
+<h2 align="center">📁 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <h3>Project Name</h3>
+  <img src="assets/project-dashboard.png" width="100%" alt="Project dashboard"/>
+  <p>One line on the problem, one line on the result.</p>
+  <code>Python</code> <code>SQL</code> <code>Power BI</code><br/>
+  <a href="REPO_LINK">View project</a>
+</td>
+<td width="50%" valign="top">
+  <h3>Project Name</h3>
+  <img src="assets/project-dashboard-2.png" width="100%" alt="Project dashboard"/>
+  <p>One line on the problem, one line on the result.</p>
+  <code>Power BI</code> <code>DAX</code><br/>
+  <a href="REPO_LINK">View project</a>
+</td>
+</tr>
+</table>
+
+<br/>
+-->
 
 <!-- GITHUB STATS -->
 <h2 align="center">📊 GitHub Statistics</h2>
@@ -162,19 +161,6 @@
 
 <br/>
 
-<!-- CONTRIBUTION GRAPH -->
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=MohammedAbdelmaksoud10&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-    alt="Contribution Activity Graph"
-  />
-</p>
-
-<br/>
-
 <!-- CONTRIBUTION SNAKE -->
 <h2 align="center">🐍 Contribution Snake</h2>
 
@@ -197,10 +183,4 @@
   />
 </p>
 
-<h3 align="center">
-  ✨ Thanks for visiting my profile!
-</h3>
-
-<p align="center">
-  <i>Keep learning. Keep exploring. Keep building.</i>
-</p>
+<h3 align="center">✨ Thanks for visiting my profile!</h3>
