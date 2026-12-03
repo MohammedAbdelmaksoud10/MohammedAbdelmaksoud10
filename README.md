@@ -1,7 +1,7 @@
 
 <!-- ANIMATED BANNER -->
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Dark Pixel Art Workspace"/>
+  <img src="assets/data-analyst-workspace.gif" width="100%" alt="Mohammed's Data Analyst Workspace"/>
 </p>
 
 <h1 align="center">
