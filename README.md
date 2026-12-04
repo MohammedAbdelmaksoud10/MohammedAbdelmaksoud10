@@ -184,4 +184,4 @@
   />
 </p>
 
-<h3 align="center">✨ Thanks for visiting my profile!</h3>
+<h3 align="center">📬 Thanks for visiting. Open to feedback and collaboration, so reach out on LinkedIn.</h3>
